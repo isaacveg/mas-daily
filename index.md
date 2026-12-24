@@ -8,7 +8,7 @@ permalink: /
 
 arXiv 上多智能体系统 / LLM 智能体（MAS / LLM-Agent）方向的每日论文日报：只收录能识别出明确 T0/T1 机构的论文，标题与摘要均由中文重写，并附 arXiv 原文链接。
 
-**最新一期：2026-12-20**　·　共 61 期　·　仓库源码：[isaacveg/mas-daily](https://github.com/isaacveg/mas-daily)
+**最新一期：2026-12-21**　·　共 62 期　·　仓库源码：[isaacveg/mas-daily](https://github.com/isaacveg/mas-daily)
 
 ## 筛选口径 {#scope}
 
@@ -18,6 +18,7 @@ arXiv `cs.MA / cs.AI / cs.CL / cs.LG / cs.SE / cs.RO` 最新投稿 → 多智能
 
 | 日期 | 收录 | T0 | T1 | 日报 |
 |------|:----:|:--:|:--:|------|
+| 2026-12-21 | 79 | 35 | 44 | [阅读]({{ site.baseurl }}/daily/2026-12-21/) |
 | 2026-12-20 | 0 | 0 | 0 | [阅读]({{ site.baseurl }}/daily/2026-12-20/) |
 | 2026-12-19 | 41 | 26 | 15 | [阅读]({{ site.baseurl }}/daily/2026-12-19/) |
 | 2026-12-18 | 87 | 34 | 53 | [阅读]({{ site.baseurl }}/daily/2026-12-18/) |
