@@ -8,7 +8,7 @@ permalink: /
 
 arXiv 上多智能体系统（严格口径：multi-agent 等明确多智能体）的每日论文日报：只收录能识别出明确 T0/T1 机构的论文，标题与摘要均由中文重写，并附 arXiv 原文链接。不收单智能体 LLM Agent。
 
-**最新一期：2026-12-30**　·　共 70 期　·　仓库源码：[isaacveg/mas-daily](https://github.com/isaacveg/mas-daily)
+**最新一期：2026-12-31**　·　共 71 期　·　仓库源码：[isaacveg/mas-daily](https://github.com/isaacveg/mas-daily)
 
 ## 筛选口径 {#scope}
 
@@ -18,6 +18,7 @@ arXiv `cs.MA / cs.AI / cs.CL / cs.LG / cs.SE / cs.RO` 最新投稿 → 多智能
 
 | 日期 | 收录 | T0 | T1 | 日报 |
 |------|:----:|:--:|:--:|------|
+| 2026-12-31 | 36 | 12 | 24 | [阅读]({{ site.baseurl }}/daily/2026-12-31/) |
 | 2026-12-30 | 1 | 0 | 1 | [阅读]({{ site.baseurl }}/daily/2026-12-30/) |
 | 2026-12-29 | 0 | 0 | 0 | [阅读]({{ site.baseurl }}/daily/2026-12-29/) |
 | 2026-12-28 | 16 | 7 | 9 | [阅读]({{ site.baseurl }}/daily/2026-12-28/) |
